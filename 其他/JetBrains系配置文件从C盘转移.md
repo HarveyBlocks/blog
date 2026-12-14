@@ -15,5 +15,5 @@
    idea.log.path=${idea.system.path}/log
    ```
 
-4. 删除C盘山文件
+4. 删除C盘上的文件
 

@@ -35,5 +35,6 @@ if [ $? -ne 0 ]; then
 fi
 
 echo "[INFO]: Success: Commit and push completed"
+echo "any key to continue..."
 read empty_read_to_sync
 exit 0

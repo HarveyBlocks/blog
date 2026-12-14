@@ -12,7 +12,7 @@ docker inspect mysql0
 docker inspect mysql1
 ```
 
-发现他们的IP地址非常解决
+发现他们的IP地址非常接近
 
 **Docker创建的容器的IP地址在同一网段下**
 
